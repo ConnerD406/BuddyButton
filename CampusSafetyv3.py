@@ -269,7 +269,7 @@ def panic_button():
 
 def alert():
     
-    print("POLICE HELP FUCK OH FUCK")
+    print("POLICE HELP")
 
 
 def main():
@@ -278,3 +278,4 @@ def main():
 
 
 main()
+
